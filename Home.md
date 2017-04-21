@@ -1,4 +1,4 @@
-# Salesforce and Nodejs Boiler Plate
+# Salesforce and NodeJs Boiler Plate
 
 Simple Node.js application with OAuth for getting started with Salesforce Integration.
 It only uses ForceTk and Bootstrap.
